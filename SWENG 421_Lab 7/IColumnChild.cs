@@ -1,0 +1,4 @@
+﻿public interface IColumnChild : INovelEntity
+{
+
+}
